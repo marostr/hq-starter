@@ -9,4 +9,4 @@ title: Initiatives
 | Initiative | Company | Status | Started |
 |---|---|---|---|
 
-<!-- Bot maintains this table. Add rows when creating new initiatives. -->
+<!-- The agent maintains this table. Add rows when creating new initiatives. -->

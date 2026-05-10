@@ -22,16 +22,27 @@ Define 3-5 keywords your content orbits around. Everything you publish should co
 
 ## Voice & Format
 
-- Define your signature opening (if any)
+- Define your signature opening (if any) — the first line on LinkedIn must be a strong hook on its own
 - Concise, concrete, no digressions. Say what you mean, build narrative around one point.
 - Conversational but professional. Humor welcome, not forced.
+
+### Writing mechanics
+
+Voice is conversational tone with edited structure. When drafting:
+
+- **Short, direct sentences.** Avoid nesting clauses. Break complex ideas into multiple simple sentences.
+- **Light signposts** ("Here's the thing", "The point is") orient scanners — but skip heavy spoken scaffolding ("as I was saying", "to circle back").
+- **Higher lexical density than speech.** Every sentence carries content. Cut filler words, hedges, and throat-clearing.
+- **Draft loose, edit tight.** First pass can sound like talking. Second pass cuts the rambling and tightens to one idea per sentence. The unedited conversational draft is never the post.
 
 ## Tactical Rules
 
 - **Never link directly in post body** — LinkedIn algorithm penalizes external links. Put links in the first comment.
 - **Standard footer** on every post: who you are, what you do, how to reach you.
 - **Tag/mention people** — pull others into discussion, especially people referenced in the post
-- **Engage actively** — comment and react on others' posts. LinkedIn rewards participation, not just publishing.
+- **Engage actively** — comment and react on others' posts. LinkedIn SSI rewards participation, not just publishing.
+- **Posting times** — test what works for your audience; weekday mornings tend to perform.
+- **Content reuse** — a post from 4+ weeks ago is "old" to the algorithm. Recycle angles.
 
 ## The Ring (review panel)
 
@@ -49,6 +60,9 @@ After every draft, run the post through these reviewers. Each grades 0-10 with s
 
 Define what you DON'T want in your content. Examples:
 - No triple-staccato statements (three short sentences pretending to be prose)
+- No em dashes (or define your house style)
+- No "before/after" framing
+- No "here's what I learned" or "let me be honest"
 - No numbered listicles as structure
 - No performative vulnerability
 - No buzzwords or jargon from your industry
@@ -57,9 +71,9 @@ Define what you DON'T want in your content. Examples:
 
 If your platform supports analytics export:
 
-1. Export data periodically (monthly recommended)
+1. Export data periodically (monthly recommended). LinkedIn: Creator Analytics → Export → XLSX, last 365 days
 2. Tell the agent to ingest from the file path
-3. Agent updates content file frontmatter with metrics (impressions, engagements, metrics_updated)
+3. Agent matches posts by URL and updates content file frontmatter with metrics (impressions, engagements, metrics_updated)
 
 ## Audience
 

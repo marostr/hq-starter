@@ -50,14 +50,20 @@ This vault is designed to be operated by a human (via Obsidian) and an AI agent 
 - Max 2 levels deep. No nested subfolders.
 
 ### Index maintenance
-- Bot maintains all index files during create/update operations
+- The agent maintains all index files during create/update operations
 - Never manually curate task lists inside initiative notes — Bases handle that
 
 ## Maintenance
 
 The full schema spec lives in `knowledge/hq-vault-design.md`. Refer to it when adding new file types or changing conventions.
 
+### Slash commands (`.claude/commands/`)
+
+- `/validate-vault` — full vault health check (structure, frontmatter, links, indexes, schema)
+- `/weekly-summary` — generate this week's `log/weekly/YYYY-Wnn.md` from git history + task changes
+- `/add-to-library` — fetch a URL / YouTube transcript / paste; save raw content; update the library wiki
+
 ## What's Active Right Now
 
-<!-- Bot maintains this list. Every active initiative should appear here. -->
+<!-- The agent maintains this list. Every active initiative should appear here. -->
 (No initiatives yet — create your first one in `initiatives/`)

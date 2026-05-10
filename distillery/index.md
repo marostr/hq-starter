@@ -12,14 +12,14 @@ Content marketing system. Compiles company knowledge and external signals into p
 
 ```
 library/ items  (raw signals)
-       |
-       v
+       │
+       ▼
 library/index.md  (compiled wiki — synthesis, concepts, connections)
-       |
-       |------------------+
-       v                  v
+       │
+       ├──────────────────┐
+       ▼                  ▼
 knowledge/          distillery/content/
-(company context)-->  (what we publish)
+(company context)──▶  (what we publish)
 ```
 
 **Inputs:**
@@ -30,7 +30,7 @@ knowledge/          distillery/content/
 - `distillery/content/<channel_id>/` — one file per published or planned content piece, organized by channel. Full post text in the body, metadata and analytics in frontmatter.
 
 **Channels:**
-- `distillery/channels/` — channel definitions with voice, format, audience, and tactical rules. These instruct the AI agent on how to draft for each channel.
+- `distillery/channels/` — channel definitions with voice, format, audience, and tactical rules. These instruct the agent on how to draft for each channel.
 
 The agent acts as the compiler: reads knowledge + library context, follows channel instructions, produces drafts. You review and publish manually.
 
@@ -38,7 +38,7 @@ The agent acts as the compiler: reads knowledge + library context, follows chann
 
 ### No automated signal ingestion
 
-You add signals manually to `library/`. Manual curation is better signal quality than automated scraping.
+You add signals manually to `library/` (use `/add-to-library`). Manual curation gives better signal quality than automated scraping, and avoids the API/ToS minefield of platform scrapers.
 
 ### Library stores raw content, not just pointers
 
@@ -54,21 +54,30 @@ This avoids duplicating data between folders and keeps a clean separation: knowl
 
 ### Library index as compiled wiki (Karpathy model)
 
-Following Karpathy's LLM knowledge base pattern: raw data goes into `library/` items, then Bot compiles `library/index.md` as a wiki — summarizing all items, categorizing by concept, surfacing connections and patterns, and maintaining cross-references. This is the intermediate "understanding" layer between raw signals and published content.
+Following Karpathy's LLM knowledge base pattern: raw data goes into `library/` items, then the agent compiles `library/index.md` as a wiki — summarizing all items, categorizing by concept, surfacing connections and patterns, and maintaining cross-references. This is the intermediate "understanding" layer between raw signals and published content.
 
-The three-layer flow: `library/ items` (raw) -> `library/index.md` (compiled wiki) -> `distillery/content/` (published). Knowledge feeds in at the content generation stage as company context.
+The three-layer flow: `library/ items` (raw) → `library/index.md` (compiled wiki) → `distillery/content/` (published). Knowledge feeds in at the content generation stage as company context.
+
+### The Ring
+
+After drafting any content, run the draft through "the ring" — a panel of fresh-perspective reviewers defined in the channel file. Each grades 0–10 with notes. Iterate until you approve. Different channels carry different ring composition to match audience.
+
+### Writing discipline
+
+Every Distillery write or edit applies Strunk-style discipline: active voice, positive form, concrete language, omit needless words, emphatic words at the end. If you have the `elements-of-style:writing-clearly-and-concisely` skill installed, invoke it.
 
 ## Channels
 
-<!-- Update this table with your channels -->
+<!-- Update this table with your channels. Examples shown below — replace with your own. -->
 
 | Channel | Cadence | Description |
 |---|---|---|
-| (define your channels in `distillery/channels/`) | | |
+| [[example-linkedin]] | 3/week | Personal LinkedIn |
+| [[example-blog]] | 2/month | Company blog |
 
 ## Pillars
 
-Content pillars are the themes that your content orbits around. Define 3-5 that map to your positioning.
+Content pillars are the themes your content orbits around. Define 3-5 that map to your positioning. Declare the pillar in each content file's frontmatter; track coverage in `plan.md`.
 
 <!-- Example:
 | Pillar | Description |

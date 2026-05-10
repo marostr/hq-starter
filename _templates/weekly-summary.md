@@ -14,11 +14,22 @@ date_end: {{sunday}}
 
 
 
+## The Big Picture
+
+
+
+## Weather Report
+
+**Going well**
+-
+
+**Going sideways**
+-
+
+**Needs attention**
+-
+
 ## By Initiative
-
-
-
-## Tasks
 
 
 
